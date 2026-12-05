@@ -1,0 +1,97 @@
+# =============================================================================
+# SURGE.IGNORE — root-level socket-client (daidoannguyen50311.surge.sh)
+# Chỉ up STATIC files (HTML/CSS/JS/IMG/FONT) — bỏ toàn bộ source / tooling.
+# =============================================================================
+
+# --------------- SOURCE PHP GỐC (CodeIgniter 4 — KHÔNG CHẠY ĐƯỢC TRÊN SURGE)
+app/
+system/
+vendor/
+writable/
+storage/
+tests/
+spark
+preload.php
+index.php
+.htaccess
+env
+.env*
+composer.*
+phpunit*
+*.php
+
+# --------------- THƯ MỤC ĐẦU VÀO CŨ (ĐÃ MOVE CONTENT LÊN ROOT — XÁCH TAY NÀY)
+deploy/
+
+# --------------- IDE / EDITOR
+.cursor/
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.trae/
+
+# --------------- NODE / BUILD
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package.json
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+server.js
+js/telegram.config.example.js
+template/js/inc.socket.js
+assets/
+deploy/
+cloudflare-worker/
+surge.token.local
+surge.domain.local
+deploy-desktop/
+deploy-desktop/netlify.token.local
+
+# --------------- OS JUNK
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+System Volume Information/
+
+# --------------- GIT
+.git/
+.gitignore
+.gitattributes
+.gitmodules
+
+# --------------- SCRIPTS NỘI BỘ (chạy local / không cần host)
+*.ps1
+*.sh
+*.cmd
+*.bat
+*.exe
+*.msi
+
+# --------------- SOURCE MAP (debug client-side — khồng cần trên production)
+*.map
+
+# --------------- DOCUMENTATION / NOTES (không ảnh hưởng runtime)
+*.md
+*.txt
+*.rst
+*.log
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+
+# --------------- ARCHIVES (user có thể đã zip lại)
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
